@@ -150,7 +150,7 @@ int main(int argc, char **argv) {
                     HEXByte[i] = (char)(HEXByte[i] - 'A' + 10);
                 }
                 else {
-                    fprintf(stderr, "File contains invalid character: < %c > or is of invalid structure. Only [0-9][a-f][A-F] characters allowed.\n", HEXByte[i]);
+                    fprintf(stderr, "File contains invalid character: < %c > or is of invalid structure. Only [0-9][a-f][A-F] characters allowed and no newlines.\n", HEXByte[i]);
                     exit(CONV_ERROR_FILE_INVALID_CONTENTS);
                 }
             }
