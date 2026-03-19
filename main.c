@@ -46,7 +46,7 @@ FILE *InFilePtr   = NULL;
 FILE *OutFilePtr  = NULL;
 char *NewFilename = NULL;
 
-void CleanUp() {
+void CleanUp(void) {
     if (InFilePtr) {
         if (fclose(InFilePtr) == EOF) {
             fprintf(stderr, "Failure closing input file. errno = %d\n", errno);
